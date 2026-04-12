@@ -1,0 +1,11 @@
+#Ignores all file types:
+*.png
+*.txt
+*.doc
+*.docx
+*.jpg
+*.mp4
+*.webp
+*.gif
+*.pdf
+/screen_captures
